@@ -1,0 +1,9 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 80" role="presentation">
+<defs><linearGradient id="g" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#3b1030"/><stop offset=".55" stop-color="#8e2f58"/><stop offset="1" stop-color="#d9775f"/></linearGradient></defs>
+<style>text{font-family:-apple-system,BlinkMacSystemFont,"Segoe UI",Helvetica,Arial,sans-serif;fill:#fff}
+.a{animation:m 22s linear infinite}.b{animation:m 34s linear infinite reverse}
+@keyframes m{to{transform:translateX(-1200px)}}
+@media (prefers-reduced-motion:reduce){.a,.b{animation:none}}</style><clipPath id="c"><rect width="1200" height="80" rx="14"/></clipPath>
+<g clip-path="url(#c)"><rect width="1200" height="80" fill="url(#g)"/>
+<path class="b" d="M0 36 C200 14 400 14 600 36 C800 58 1000 58 1200 36 C1400 14 1600 14 1800 36 C2000 58 2200 58 2400 36 V120 H0 Z" fill="#fff" fill-opacity=".10"/>
+<path class="a" d="M0 50 C200 68 400 68 600 50 C800 32 1000 32 1200 50 C1400 68 1600 68 1800 50 C2000 32 2200 32 2400 50 V120 H0 Z" fill="#24091f" fill-opacity=".38"/></g></svg>

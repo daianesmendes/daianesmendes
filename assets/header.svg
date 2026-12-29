@@ -1,0 +1,11 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 300" role="img" aria-label="Daiane Mendes, AI and Software Developer">
+<defs><linearGradient id="g" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#3b1030"/><stop offset=".55" stop-color="#8e2f58"/><stop offset="1" stop-color="#d9775f"/></linearGradient></defs>
+<style>text{font-family:-apple-system,BlinkMacSystemFont,"Segoe UI",Helvetica,Arial,sans-serif;fill:#fff}
+.a{animation:m 22s linear infinite}.b{animation:m 34s linear infinite reverse}
+@keyframes m{to{transform:translateX(-1200px)}}
+@media (prefers-reduced-motion:reduce){.a,.b{animation:none}}</style><clipPath id="c"><rect width="1200" height="300" rx="14"/></clipPath>
+<g clip-path="url(#c)"><rect width="1200" height="300" fill="url(#g)"/>
+<path class="b" d="M0 236 C200 202 400 202 600 236 C800 270 1000 270 1200 236 C1400 202 1600 202 1800 236 C2000 270 2200 270 2400 236 V340 H0 Z" fill="#fff" fill-opacity=".10"/>
+<path class="a" d="M0 256 C200 284 400 284 600 256 C800 228 1000 228 1200 256 C1400 284 1600 284 1800 256 C2000 228 2200 228 2400 256 V340 H0 Z" fill="#24091f" fill-opacity=".38"/>
+<text x="600" y="138" text-anchor="middle" font-size="76" font-weight="700" letter-spacing="-1.5">Daiane Mendes</text>
+<text x="600" y="184" text-anchor="middle" font-size="27" fill-opacity=".9">AI &amp; Software Developer</text></g></svg>
