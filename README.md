@@ -1,4 +1,4 @@
-<img src="assets/header.svg" width="100%" alt="Daiane Mendes, AI & Software Developer">
+<picture><img src="assets/header.svg" width="100%" alt="Daiane Mendes, AI & Software Developer"></picture>
 
 <h3 align="center">I build LLM agents and full-stack apps, from the data to the deploy</h3>
 
@@ -38,25 +38,25 @@
 ## 🛠️ Tech stack
 
 <p>
-  <img alt="Python" src="https://img.shields.io/badge/Python-6b2148?style=for-the-badge&logo=python&logoColor=white">
-  <img alt="FastAPI" src="https://img.shields.io/badge/FastAPI-6b2148?style=for-the-badge&logo=fastapi&logoColor=white">
-  <img alt="scikit-learn" src="https://img.shields.io/badge/scikit--learn-6b2148?style=for-the-badge&logo=scikitlearn&logoColor=white">
-  <img alt="Pydantic" src="https://img.shields.io/badge/Pydantic-6b2148?style=for-the-badge&logo=pydantic&logoColor=white">
-  <img alt="OpenAI API" src="https://img.shields.io/badge/OpenAI%20API-6b2148?style=for-the-badge&logo=openai&logoColor=white">
-  <img alt="Gemini" src="https://img.shields.io/badge/Gemini-6b2148?style=for-the-badge&logo=googlegemini&logoColor=white">
+  <picture><img alt="Python" src="https://img.shields.io/badge/Python-6b2148?style=for-the-badge&logo=python&logoColor=white"></picture>
+  <picture><img alt="FastAPI" src="https://img.shields.io/badge/FastAPI-6b2148?style=for-the-badge&logo=fastapi&logoColor=white"></picture>
+  <picture><img alt="scikit-learn" src="https://img.shields.io/badge/scikit--learn-6b2148?style=for-the-badge&logo=scikitlearn&logoColor=white"></picture>
+  <picture><img alt="Pydantic" src="https://img.shields.io/badge/Pydantic-6b2148?style=for-the-badge&logo=pydantic&logoColor=white"></picture>
+  <picture><img alt="OpenAI API" src="https://img.shields.io/badge/OpenAI%20API-6b2148?style=for-the-badge&logo=openai&logoColor=white"></picture>
+  <picture><img alt="Gemini" src="https://img.shields.io/badge/Gemini-6b2148?style=for-the-badge&logo=googlegemini&logoColor=white"></picture>
 </p>
 <p>
-  <img alt="TypeScript" src="https://img.shields.io/badge/TypeScript-8e2f58?style=for-the-badge&logo=typescript&logoColor=white">
-  <img alt="Next.js" src="https://img.shields.io/badge/Next.js-8e2f58?style=for-the-badge&logo=nextdotjs&logoColor=white">
-  <img alt="React" src="https://img.shields.io/badge/React-8e2f58?style=for-the-badge&logo=react&logoColor=white">
-  <img alt="Tailwind CSS" src="https://img.shields.io/badge/Tailwind%20CSS-8e2f58?style=for-the-badge&logo=tailwindcss&logoColor=white">
+  <picture><img alt="TypeScript" src="https://img.shields.io/badge/TypeScript-8e2f58?style=for-the-badge&logo=typescript&logoColor=white"></picture>
+  <picture><img alt="Next.js" src="https://img.shields.io/badge/Next.js-8e2f58?style=for-the-badge&logo=nextdotjs&logoColor=white"></picture>
+  <picture><img alt="React" src="https://img.shields.io/badge/React-8e2f58?style=for-the-badge&logo=react&logoColor=white"></picture>
+  <picture><img alt="Tailwind CSS" src="https://img.shields.io/badge/Tailwind%20CSS-8e2f58?style=for-the-badge&logo=tailwindcss&logoColor=white"></picture>
 </p>
 <p>
-  <img alt="PostgreSQL" src="https://img.shields.io/badge/PostgreSQL-b0503f?style=for-the-badge&logo=postgresql&logoColor=white">
-  <img alt="Supabase" src="https://img.shields.io/badge/Supabase-b0503f?style=for-the-badge&logo=supabase&logoColor=white">
-  <img alt="Docker" src="https://img.shields.io/badge/Docker-b0503f?style=for-the-badge&logo=docker&logoColor=white">
-  <img alt="GitHub Actions" src="https://img.shields.io/badge/GitHub%20Actions-b0503f?style=for-the-badge&logo=githubactions&logoColor=white">
-  <img alt="Vercel" src="https://img.shields.io/badge/Vercel-b0503f?style=for-the-badge&logo=vercel&logoColor=white">
+  <picture><img alt="PostgreSQL" src="https://img.shields.io/badge/PostgreSQL-b0503f?style=for-the-badge&logo=postgresql&logoColor=white"></picture>
+  <picture><img alt="Supabase" src="https://img.shields.io/badge/Supabase-b0503f?style=for-the-badge&logo=supabase&logoColor=white"></picture>
+  <picture><img alt="Docker" src="https://img.shields.io/badge/Docker-b0503f?style=for-the-badge&logo=docker&logoColor=white"></picture>
+  <picture><img alt="GitHub Actions" src="https://img.shields.io/badge/GitHub%20Actions-b0503f?style=for-the-badge&logo=githubactions&logoColor=white"></picture>
+  <picture><img alt="Vercel" src="https://img.shields.io/badge/Vercel-b0503f?style=for-the-badge&logo=vercel&logoColor=white"></picture>
 </p>
 
-<img src="assets/footer.svg" width="100%" alt="">
+<picture><img src="assets/footer.svg" width="100%" alt=""></picture>
