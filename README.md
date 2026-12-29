@@ -9,7 +9,7 @@
 
 ## 👩‍💻 About me
 
-- 🤖 I work with **LLM agents, RAG and full-stack apps** in Python, TypeScript and Next.js.
+- 🤖 I work with **LLM agents, RAG and full-stack apps** in Python, TypeScript and Next.js, using the **OpenAI API** at work and Gemini and Groq in my own projects.
 - 🧪 I test and evaluate what I build: my projects include automated tests, LLM evaluation and checks in code.
 - 🚀 Both projects below are live, so you can try them in the browser.
 - 📍 Curitiba, Brazil.
@@ -42,6 +42,7 @@
   <img alt="FastAPI" src="https://img.shields.io/badge/FastAPI-6b2148?style=for-the-badge&logo=fastapi&logoColor=white">
   <img alt="scikit-learn" src="https://img.shields.io/badge/scikit--learn-6b2148?style=for-the-badge&logo=scikitlearn&logoColor=white">
   <img alt="Pydantic" src="https://img.shields.io/badge/Pydantic-6b2148?style=for-the-badge&logo=pydantic&logoColor=white">
+  <img alt="OpenAI API" src="https://img.shields.io/badge/OpenAI%20API-6b2148?style=for-the-badge&logo=openai&logoColor=white">
   <img alt="Gemini" src="https://img.shields.io/badge/Gemini-6b2148?style=for-the-badge&logo=googlegemini&logoColor=white">
 </p>
 <p>
